@@ -1,0 +1,14 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>MockRender</title>
+        <item>
+            <title>1.0.1</title>
+            <pubDate>Thu, 24 Dec 2026 16:35:02 +0200</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/ossacodes/MockRender/releases/download/v1.0.1/MockRender.zip" length="33968987" type="application/octet-stream" sparkle:edSignature="APfBoOAmSlR6gh7yI3tKc8IWxBISraFr9Dp237L67Ic5+AEAh5/qTNDzUG6Y+gSnS6orTSoSpSa7M23Wc2AbAQ=="/>
+        </item>
+    </channel>
+</rss>
